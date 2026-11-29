@@ -1,11 +1,11 @@
-☕ 크립토 모닝 브리핑 — 2026.11.28
+☕ 크립토 모닝 브리핑 — 2026.11.29
 
-1️⃣ 이더리움 Glamsterdam, Hoodi 테스트넷 12월 15일 일정 보도
-2️⃣ 일본은행 관계자, 스테이블코인 준비자산 규칙 필요성 강조 보도
-3️⃣ 한·중·일·ASEAN, 디지털 결제·크립토 규제 작업반 구성 추진 보도
-4️⃣ Tether, Bitdeer 주식 약 1천만 달러 매입 보도
-5️⃣ CryptoQuant: BTC 지속 회복에 USDT 공급 증가 필요 — 분석 보도
+1️⃣ Binance, 부탄 아시아 허브 추진·예비인가 확보 — 정식 면허는 미취득
+2️⃣ Bybit, 해킹 사후보고서 비공개 방침 보도
+3️⃣ 라트비아 중앙은행, 비트코인 준비자산 구상에 반대 보도
+4️⃣ Franklin Templeton, 12월 1일 HYPE 지수 ETF 편입 예정 보도
+5️⃣ 중국, 분산 디지털 신원 규정 2027년 3월 시행
 
-📌 테스트넷 일정·결제 규제·스테이블코인 유동성 주목. 공식 RSS 보도 인용이며 원문·CT 대조는 미완료.
+📌 인허가·사고 공개·제도권 편입에 주목. 일부 전일 보완 이슈·RSS 한정 인용 포함, CT 대조 미완료.
 
-📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-11-28.md
+📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-11-29.md
