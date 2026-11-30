@@ -7,6 +7,21 @@
 
 ## 보고 이력
 
+### 2026-11-30
+1. 라트비아 FIU, 러시아 크립토 제재 회피망 진화 지적
+2. Kalshi, 미국 주별 영업 제한 법정 공방 지속
+3. 매사추세츠, 크립토 ATM 금지 법안 1월 5일 처리 시한 보도
+4. Injective, SEC에 토큰화 주식 주문장 허용 요청 보도
+5. 브라질 B3·주요 은행, 헤알 연동 스테이블코인 추진 보도
+- 📄 작성 완료: reports/2026-11-30.md / latest-briefing.md
+- 전송 상태: 전송 대기 (coo 실행주의 conversation route 확인; 이관 대상 -1003930029847).
+- 예외: 검색 422, CoinDesk 본문 429 → 공식 RSS 범위 한정. Cointelegraph 본문 1건 확인. CT·당사자 원문 대조 미완료. 11/27 보완 2건 포함.
+- 📄 작성 완료: reports/2026-11-30.md / latest-briefing.md
+- ✅ 텔레그램 전송 완료 (messageId: 991, accountId: coo, target: -1003930029847; 기존 -5295629261에서 이관된 동일 실행주의 그룹, conversation route status=sent 확인).
+- 예외: 검색 422·CoinDesk 본문 429 → 공식 RSS 확인 범위 한정. Cointelegraph 본문 1건 확인. CT 직접 대조 미완료, 11월 27일 보완 2건 포함.
+- GitHub 보존: briefing: 2026-11-30 커밋 대상.
+
+
 ### 2026-11-29
 1. Binance, 부탄 아시아 허브 추진·예비인가 확보 — 정식 면허는 미취득
 2. Bybit, 해킹 사후보고서 비공개 방침 보도
