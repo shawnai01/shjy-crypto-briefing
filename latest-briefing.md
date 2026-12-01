@@ -1,11 +1,11 @@
-☕ 크립토 모닝 브리핑 — 2026.11.30
+☕ 크립토 모닝 브리핑 — 2026.12.01
 
-1️⃣ 라트비아 FIU, 러시아 크립토 제재 회피망 진화 지적
-2️⃣ Kalshi, 미국 주별 영업 제한 법정 공방 지속
-3️⃣ 매사추세츠, 크립토 ATM 금지 법안 1월 5일 처리 시한 보도
-4️⃣ Injective, SEC에 토큰화 주식 주문장 허용 요청 보도
-5️⃣ 브라질 B3·주요 은행, 헤알 연동 스테이블코인 추진 보도
+1️⃣ Cosmos Hub, 취약점 패치 위해 블록 생성 일시 중단
+2️⃣ Mercado Bitcoin, 해킹 후 거래 복구 확대 — 외부 출금은 중단 지속
+3️⃣ Galaxy 주도 1.03억 달러 SKY 거래 — stUSDS 유동성 완화
+4️⃣ Strategy, 1,195 BTC 추가 매수 보도
+5️⃣ Binance, 홍콩 주식·ETF 1천여 종 USDC 거래 12월 1일 개시 예정
 
-📌 규제·제재 대응과 전통 금융 결제 레일이 핵심. 4~5번은 11/27 보완 이슈이며 일부는 공식 RSS 확인 범위입니다.
+📌 보안·출금 유동성 점검이 우선, 기관 자금과 전통자산 접점은 확대.
 
-📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-11-30.md
+📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-01.md

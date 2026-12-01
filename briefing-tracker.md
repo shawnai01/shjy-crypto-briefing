@@ -7,6 +7,18 @@
 
 ## 보고 이력
 
+### 2026-12-01
+1. Cosmos Hub, 취약점 패치 위해 블록 생성 일시 중단
+2. Mercado Bitcoin, 해킹 후 거래 복구 확대 — 외부 출금은 중단 지속
+3. Galaxy 주도 1.03억 달러 SKY 거래 — stUSDS 유동성 완화
+4. Strategy, 1,195 BTC 추가 매수 보도
+5. Binance, 홍콩 주식·ETF 1천여 종 USDC 거래 12월 1일 개시 예정
+- 📄 작성 완료: reports/2026-12-01.md / latest-briefing.md
+- ✅ 텔레그램 전송 완료 (messageId: 1009, accountId: coo, target: -1003930029847; 기존 -5295629261에서 이관된 동일 실행주의 그룹, route status=sent).
+- GitHub 보존: briefing: 2026-12-01 커밋 대상.
+- 예외: 검색 422 → 공식 RSS 수집. 기사 5건·원문 2건 확인. CT 직접 대조 미완료, SEC 403.
+
+
 ### 2026-11-30
 1. 라트비아 FIU, 러시아 크립토 제재 회피망 진화 지적
 2. Kalshi, 미국 주별 영업 제한 법정 공방 지속
