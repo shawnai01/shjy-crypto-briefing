@@ -7,6 +7,18 @@
 
 ## 보고 이력
 
+### 2026-12-03
+1. 한국 국회, 크립토 과세 2029년 유예 법안 통과 보도
+2. Binance 해킹 동결 USD1 약 2,782만 개 반환 확인
+3. OCC, USD1 디페그 경위 검토 계획 보도
+4. Metaplanet, 미국 Superplanet 통해 이중 상장 자금조달 확대
+5. Fireblocks PQB, 양자내성 비용 절감 주장 — 미감사 연구 단계
+- 📄 작성 완료: reports/2026-12-03.md / latest-briefing.md
+- ✅ 텔레그램 전송 완료 (messageId: 1031, accountId: coo, target: -1003930029847; 기존 -5295629261에서 이관된 동일 실행주의 그룹, route status=sent).
+- 예외: 기사 5건·Etherscan·EmberCN·Fireblocks 보안정책 본문 확인. CT 10계정 전체 대조 미완료. 국회 의안 본문 추출 실패, OCC·Metaplanet 당사자 원문 미대조로 기사 인용 한정.
+- GitHub 보존: briefing: 2026-12-03 커밋 대상.
+
+
 ### 2026-12-02
 1. Fed 보먼, 스테이블코인 규칙 확정 지연 가능성 경고 보도
 2. Binance 해킹 자산 반환, 법원 6주 기한 유지 보도
