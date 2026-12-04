@@ -1,11 +1,11 @@
-☕ 크립토 모닝 브리핑 — 2026.12.03
+☕ 크립토 모닝 브리핑 — 2026.12.04
 
-1️⃣ 한국 국회, 크립토 과세 2029년 유예 법안 통과 보도
-2️⃣ Binance 해킹 동결 USD1 약 2,782만 개 반환 확인
-3️⃣ OCC, USD1 디페그 경위 검토 계획 보도
-4️⃣ Metaplanet, 미국 Superplanet 통해 이중 상장 자금조달 확대
-5️⃣ Fireblocks PQB, 양자내성 비용 절감 주장 — 미감사 연구 단계
+1️⃣ 두나무 김형년 부회장 사의 표명 — 수리 여부는 미확인
+2️⃣ Sky 공동창업자, 유동성 경색 후 재단 이사 사임 보도
+3️⃣ Coinbase, 양자보안 대응 강화 — 즉각적 침해와 구분
+4️⃣ Starknet L1 전환, 공식 로드맵상 연구·투표 필요 단계
+5️⃣ Trump Media BTC 담보대출 조건 보도 — 실제 청산 미확인
 
-📌 과세 일정·스테이블코인 감독 변화에 주목. 연구 발표는 상용화와 구분.
+📌 지배구조·담보 유동성·보안 이행에 주목. 계획과 확정 사실을 구분.
 
-📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-03.md
+📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-04.md
