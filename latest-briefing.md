@@ -1,11 +1,11 @@
-☕ 크립토 모닝 브리핑 — 2026.12.04
+☕ 크립토 모닝 브리핑 — 2026.12.05
 
-1️⃣ 두나무 김형년 부회장 사의 표명 — 수리 여부는 미확인
-2️⃣ Sky 공동창업자, 유동성 경색 후 재단 이사 사임 보도
-3️⃣ Coinbase, 양자보안 대응 강화 — 즉각적 침해와 구분
-4️⃣ Starknet L1 전환, 공식 로드맵상 연구·투표 필요 단계
-5️⃣ Trump Media BTC 담보대출 조건 보도 — 실제 청산 미확인
+1️⃣ FinCEN, MEXC 송금 제한 시행 2027년 1월 9일로 연기
+2️⃣ CFTC, 예측시장 공익성 심사 최종 규칙 승인
+3️⃣ Binance, Android Chrome 저장 비밀번호 노출 위험 경고
+4️⃣ Hyperliquid, 2027년 1분기 양자내성 기술 제안 예고
+5️⃣ Token Terminal, Artemis 크립토 데이터 사업 인수 합의
 
-📌 지배구조·담보 유동성·보안 이행에 주목. 계획과 확정 사실을 구분.
+📌 규제 심사와 보안 전환이 중심 — 시행 연기·기술 제안은 해제·적용 완료가 아닙니다.
 
-📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-04.md
+📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-05.md
