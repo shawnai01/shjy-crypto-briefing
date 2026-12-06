@@ -7,6 +7,12 @@
 
 ## 보고 이력
 
+### 2026-12-06
+- 📄 작성 완료: reports/2026-12-06.md / latest-briefing.md
+- ✅ 텔레그램 전송 완료 (messageId: 1072, accountId: coo, target: -1003930029847; 기존 -5295629261에서 이관된 동일 실행주의 그룹, route status=sent).
+- 예외: 검색 422 → RSS 대체. 기사 5건·Reuters 전재·Bitquery 확인. CT 전체 대조 미완료, Binance 공지 추출 실패·반론 X 404·BlackRock PDF 미대조. 12/4 보완 2건 포함.
+- GitHub 보존: briefing: 2026-12-06 커밋 대상.
+
 ### 2026-12-05
 - 📄 작성 완료: reports/2026-12-05.md / latest-briefing.md
 - ✅ 텔레그램 전송 완료 (messageId: 1044, accountId: coo, target: -1003930029847; 기존 -5295629261에서 이관된 동일 실행주의 그룹, route status=sent).
