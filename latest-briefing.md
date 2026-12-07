@@ -1,11 +1,11 @@
-☕ 크립토 모닝 브리핑 — 2026.12.06
+☕ 크립토 모닝 브리핑 — 2026.12.07
 
-1️⃣ Binance, 콜드월렛 이전·최소 $1천만 보안 지원 계획 보도
-2️⃣ Trump Media, BTC 대출 마진콜 대응 $2,500만 송금 보도
-3️⃣ Espresso ‘17초’ BTC 보호 실험에 안전성 반론 — 미감사
-4️⃣ BlackRock, L2 수수료의 ETH 가치 귀속 개선 필요성 제기
-5️⃣ BTC 거래소 유입 급증 보도 — 유입 ≠ 매도 (12/4 관측)
+1️⃣ EF, BN254 보안 경고 — 일반 ETH 지갑·L1은 영향 없음
+2️⃣ OpenAI·Anthropic: 즉각적 대중 위협 아냐, 양자내성 전환 가속
+3️⃣ Payward, 미국 신탁은행 조건부 승인 — 영업 개시와 구분
+4️⃣ 프랑스 DeFi 접근 책임안 재조명 — 확정법 아님 (12/6 해설)
+5️⃣ Token Terminal, Artemis 데이터 사업 인수 합의 (12/4 보완)
 
-📌 보안 계획을 검증 완료로 혼동하지 말고 담보 레버리지에 주의. 12/4 보완 이슈 포함.
+📌 보안 경고는 적용 범위부터, 승인·제안·합의는 완료 사실과 구분.
 
-📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-06.md
+📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-07.md
