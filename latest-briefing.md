@@ -1,11 +1,11 @@
-☕ 크립토 모닝 브리핑 — 2026.12.07
+☕ 크립토 모닝 브리핑 — 2026.12.08
 
-1️⃣ EF, BN254 보안 경고 — 일반 ETH 지갑·L1은 영향 없음
-2️⃣ OpenAI·Anthropic: 즉각적 대중 위협 아냐, 양자내성 전환 가속
-3️⃣ Payward, 미국 신탁은행 조건부 승인 — 영업 개시와 구분
-4️⃣ 프랑스 DeFi 접근 책임안 재조명 — 확정법 아님 (12/6 해설)
-5️⃣ Token Terminal, Artemis 데이터 사업 인수 합의 (12/4 보완)
+1️⃣ BlackRock·Fidelity 등, BTC 양자내성 개발 지원 보도 — 업그레이드 확정 아님
+2️⃣ ICE, 12/21 USDC 선물 담보 허용 계획 — 초기 할인율 2%
+3️⃣ 영국, 디지털증권 샌드박스 2032년까지 연장 발표
+4️⃣ Strategy, 500 BTC 추가 매수 보도 — 총 853,000 BTC
+5️⃣ Kalshi, 대법원에 뉴저지 사건 심리 거부 요청 — 판결 아님
 
-📌 보안 경고는 적용 범위부터, 승인·제안·합의는 완료 사실과 구분.
+📌 보안 전환과 제도권 인프라 확대가 병행. 계획·주장과 완료 사실을 구분하자.
 
-📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-07.md
+📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-08.md
