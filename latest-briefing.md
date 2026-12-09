@@ -1,11 +1,11 @@
-☕ 크립토 모닝 브리핑 — 2026.12.08
+☕ 크립토 모닝 브리핑 — 2026.12.09
 
-1️⃣ BlackRock·Fidelity 등, BTC 양자내성 개발 지원 보도 — 업그레이드 확정 아님
-2️⃣ ICE, 12/21 USDC 선물 담보 허용 계획 — 초기 할인율 2%
-3️⃣ 영국, 디지털증권 샌드박스 2032년까지 연장 발표
-4️⃣ Strategy, 500 BTC 추가 매수 보도 — 총 853,000 BTC
-5️⃣ Kalshi, 대법원에 뉴저지 사건 심리 거부 요청 — 판결 아님
+1️⃣ SEC, 증권·크립토 통합 취급 브로커 규칙 제안
+2️⃣ 미 노동부, 401(k) 대체투자 평가 최종 규칙 발표 보도
+3️⃣ Tether, Ethena 전략투자·2027년 USDT 대출 추진
+4️⃣ GameStop, 10월 말 기준 BTC 보유 전량 정리 보도
+5️⃣ Immunefi: 11월 중대 취약점 37건 확인
 
-📌 보안 전환과 제도권 인프라 확대가 병행. 계획·주장과 완료 사실을 구분하자.
+📌 제도권 진입 경로는 넓어지지만, 시행 전 계획과 보안·재무 위험은 구분해서 보자.
 
-📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-08.md
+📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-09.md
