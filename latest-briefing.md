@@ -1,11 +1,11 @@
-☕ 크립토 모닝 브리핑 — 2026.12.09
+☕ 크립토 모닝 브리핑 — 2026.12.10
 
-1️⃣ SEC, 증권·크립토 통합 취급 브로커 규칙 제안
-2️⃣ 미 노동부, 401(k) 대체투자 평가 최종 규칙 발표 보도
-3️⃣ Tether, Ethena 전략투자·2027년 USDT 대출 추진
-4️⃣ GameStop, 10월 말 기준 BTC 보유 전량 정리 보도
-5️⃣ Immunefi: 11월 중대 취약점 37건 확인
+1️⃣ Fed 25bp 인상 보도…2027년 금리 전망 중앙값 4.6%
+2️⃣ EF, 양자·AI 보안 최우선 전환…Hegotá 내년 1분기 목표
+3️⃣ Cboe·Ondo, 미국 토큰화 주식 거래장 검토 MOU
+4️⃣ Broadridge, 의결권 보존 자사주 토큰화 파일럿
+5️⃣ 미 상원 국방법안, 예측시장 내부정보 거래 제한 추진
 
-📌 제도권 진입 경로는 넓어지지만, 시행 전 계획과 보안·재무 위험은 구분해서 보자.
+📌 긴축 부담 속 토큰화·양자보안 가속. 목표·법안은 확정 시행과 구분.
 
-📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-09.md
+📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-10.md
