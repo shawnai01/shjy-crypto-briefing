@@ -7,6 +7,13 @@
 
 ## 보고 이력
 
+### 2026-12-11
+- 📄 작성 완료: reports/2026-12-11.md / latest-briefing.md
+- ✅ 텔레그램 전송 완료 (messageId: 1117, accountId: coo, target: -1003930029847; 기존 -5295629261에서 이관된 동일 실행주의 그룹, route status=sent).
+- 예외: 검색 422·CoinDesk RSS 429. 기사 5건·EF 공식 본문 확인. Coinbase 원문 403, FDIC 규정·Nasdaq PDF·CT 직접 대조 미완료.
+- GitHub 보존: briefing: 2026-12-11 커밋 대상.
+
+
 ### 2026-12-10
 - 📄 작성 완료: reports/2026-12-10.md / latest-briefing.md
 - ✅ 텔레그램 전송 완료 (messageId: 1108, accountId: coo, target: -1003930029847; 기존 -5295629261에서 이관된 동일 실행주의 그룹, route status=sent).
