@@ -1,11 +1,11 @@
-☕ 크립토 모닝 브리핑 — 2026.12.11
+☕ 크립토 모닝 브리핑 — 2026.12.12
 
-1️⃣ Coinbase, BTC 콜드월렛 보안 이관 1월 19일 목표 — 완전한 양자내성과는 구별
-2️⃣ 미국 FDIC 스테이블코인 최종 규칙 승인 보도 — SEC 수탁안은 제안 단계
-3️⃣ Nasdaq, 발행사 주도 토큰화 주식 거래장 2027년 2분기 추진·승인 조건부
-4️⃣ Ethereum Foundation, 핵심 인프라 자금 우선순위 ‘Kernel’ 공개
-5️⃣ Dolomite USD1, 부채 상환 진척에도 출금 유동성 부족 지속 보도
+1️⃣ Ledger, 개인키 취약점 영향 앱 7종 추가·패치 공개 — 공식 Wallet에서 갱신
+2️⃣ 미 Titus 의원, CFTC 예측시장 규칙 폐지 결의안 발의 — 폐지 확정 아님
+3️⃣ Zcash NU8, 양자내성 주소·Sapling 입금 중단 테스트 — 메인넷 아님
+4️⃣ THORChain, 노드 선택형 주소 스크리닝 제안 — 합의 규칙 변경 아님
+5️⃣ Goldman, BTC 인컴 ETF 신청 철회 보도 — 철회 이유 미공개
 
-📌 보안·제도화는 진전, DeFi는 장부상 건전성과 실제 출금 유동성 구분이 핵심.
+📌 보안은 즉시 대응, 업그레이드·규제는 제안과 실제 적용 단계를 구분. 원문·검증 한계는 상세 참조.
 
-📄 상세·출처·검증 한계: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-11.md
+📄 상세 보고서: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-12.md
