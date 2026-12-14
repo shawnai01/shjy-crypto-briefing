@@ -7,6 +7,12 @@
 
 ## 보고 이력
 
+### 2026-12-14
+- 📄 작성 완료: reports/2026-12-14.md / latest-briefing.md
+- ✅ 텔레그램 전송 완료 (messageId: 1144, accountId: coo, target: -1003930029847; 기존 -5295629261에서 이관된 동일 실행주의 그룹, route status=sent).
+- 예외: 검색 422 → RSS 대체. 기사 4건·개발자 원문 2건 확인. CT 전체 대조 미완료, Hylo X 제목만 확인·Guardian 403. 주간 종합에서 BTC·ETH 논의 분리.
+- GitHub 보존: briefing: 2026-12-14 커밋 대상.
+
 ### 2026-12-13
 - 📄 작성 완료: reports/2026-12-13.md / latest-briefing.md
 - ✅ 텔레그램 전송 완료 (messageId: 1134, accountId: coo, target: -1003930029847; 기존 -5295629261에서 이관된 동일 실행주의 그룹, route status=sent).

@@ -1,11 +1,11 @@
-☕ 크립토 모닝 브리핑 — 2026.12.13
+☕ 크립토 모닝 브리핑 — 2026.12.14
 
-1️⃣ ECB, 디지털 유로 암호 알고리즘 교체형 설계 검토 보도
-2️⃣ Armstrong “크립토는 AI 선호 통화 될 것” — 전망 발언
-3️⃣ Mesh, Aurex 인수로 브라질 Pix·스테이블코인 연결 추진
-4️⃣ Robinhood 11월 크립토 거래액 전년 대비 48% 감소 보도
-5️⃣ Blockchain.com, 나이지리아 SEC 정식 등록 발표
+1️⃣ BTC 9주 연속 하락 종료 — 주간 상승, 저점 확정은 아님
+2️⃣ Hylo 약 986만 달러 풀 손실 — 48시간 내 반환 시 10% 보상 제안
+3️⃣ BTC 암호학자, secp256k1 조기 전환 촉구 — 해독 입증·포크 확정 아님
+4️⃣ Ethereum pq-orbit, 신속한 암호 전환 제안 — 경제적 보안 절충 논의
+5️⃣ 호주 총리, AI 기업들과 사이버공격 대응 논의 예고 보도
 
-📌 보안 전환·인가·실수요를 구분해서 볼 때. 12/11 보완 3건 포함.
+📌 반등보다 보안 전환의 실행 단계와 DeFi 자금 회수 여부를 구분할 때.
 
-📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-13.md
+📄 상세·출처: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-14.md
