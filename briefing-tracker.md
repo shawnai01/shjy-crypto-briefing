@@ -7,6 +7,12 @@
 
 ## 보고 이력
 
+### 2026-12-15
+- 📄 작성 완료: reports/2026-12-15.md / latest-briefing.md
+- ✅ 텔레그램 전송 완료 (messageId: 1154, accountId: coo, target: -1003930029847; 기존 -5295629261에서 이관된 동일 실행주의 그룹, route status=sent).
+- 예외: 검색 422·CoinDesk RSS 429 → 공개 RSS 대체. 기사 5건·공식 원문 4건 본문 대조. CT 전체 대조 미완료, Vitalik X 제목 일부만 확인.
+- GitHub 보존: briefing: 2026-12-15 커밋 대상.
+
 ### 2026-12-14
 - 📄 작성 완료: reports/2026-12-14.md / latest-briefing.md
 - ✅ 텔레그램 전송 완료 (messageId: 1144, accountId: coo, target: -1003930029847; 기존 -5295629261에서 이관된 동일 실행주의 그룹, route status=sent).
