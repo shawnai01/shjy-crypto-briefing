@@ -7,6 +7,12 @@
 
 ## 보고 이력
 
+### 2026-12-16
+- 📄 작성 완료: reports/2026-12-16.md / latest-briefing.md
+- ✅ 텔레그램 전송 완료 (messageId: 1160, accountId: coo, target: -1003930029847; 기존 -5295629261에서 이관된 동일 실행주의 그룹, route status=sent).
+- 예외: 검색 422 → 공개 RSS. 기사 5건·공식 원문 4건 확인, SEC 403. CT 전체 대조 미완료(Stani X 제목 일부). Ethereum 메인넷 날짜는 공식 미정 우선.
+- GitHub 보존: briefing: 2026-12-16 커밋 대상.
+
 ### 2026-12-15
 - 📄 작성 완료: reports/2026-12-15.md / latest-briefing.md
 - ✅ 텔레그램 전송 완료 (messageId: 1154, accountId: coo, target: -1003930029847; 기존 -5295629261에서 이관된 동일 실행주의 그룹, route status=sent).
