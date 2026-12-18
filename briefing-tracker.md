@@ -7,6 +7,12 @@
 
 ## 보고 이력
 
+### 2026-12-18
+- 작성 완료: reports/2026-12-18.md / latest-briefing.md
+- 전송 완료: messageId 1195; accountId=cso 지정 직접 발송 1회; 실제 반환 chatId=-1003930029847, ok=true.
+- 예외: 검색 422 → RSS. 기사 5건·Base 공식·NADA 원보도 본문 확인. DOJ 추출 실패, S&P·Chainalysis 원문 및 CT 10계정 전체 대조 미완료.
+- GitHub 보존: briefing: 2026-12-18 커밋 대상.
+
 ### 2026-12-17
 - 📄 작성 완료: reports/2026-12-17.md / latest-briefing.md
 - ✅ 텔레그램 전송 완료 (messageId: 1173, accountId: coo, target: -1003930029847; 기존 -5295629261에서 이관된 동일 실행주의 그룹, route status=sent).
