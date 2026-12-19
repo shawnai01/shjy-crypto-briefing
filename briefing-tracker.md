@@ -7,6 +7,12 @@
 
 ## 보고 이력
 
+### 2026-12-19
+- 작성 완료: reports/2026-12-19.md / latest-briefing.md
+- 전송 완료: messageId 1199; accountId=cso 지정 직접 발송 1회; 실제 반환 chatId=-1003930029847, ok=true.
+- 예외: 검색 422 → RSS. 기사 5건·Aave 공식 본문 확인. 프랑스 법안 제출 확인, 조항·예산 전문 미대조. Binance 추출 실패·SEC 403·텍사스 PDF 및 CT 10계정 직접 대조 미완료.
+- GitHub 보존: briefing: 2026-12-19 커밋 대상.
+
 ### 2026-12-18
 - 작성 완료: reports/2026-12-18.md / latest-briefing.md
 - 전송 완료: messageId 1195; accountId=cso 지정 직접 발송 1회; 실제 반환 chatId=-1003930029847, ok=true.
