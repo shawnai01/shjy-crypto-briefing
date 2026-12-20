@@ -7,6 +7,13 @@
 
 ## 보고 이력
 
+### 2026-12-20
+- 작성 완료: reports/2026-12-20.md / latest-briefing.md
+- 전송 완료: messageId 1207; accountId=cso 지정 직접 발송 1회; 실제 반환 chatId=-1003930029847, ok=true.
+- 예외: 12/18 미수록 보완 5건. 검색 422·CoinDesk RSS 429. 기사 본문 5건 확인, CT 직접 대조 미완료·당사자 원문 일부 미대조.
+- GitHub 보존: briefing: 2026-12-20 커밋 대상.
+
+
 ### 2026-12-19
 - 작성 완료: reports/2026-12-19.md / latest-briefing.md
 - 전송 완료: messageId 1199; accountId=cso 지정 직접 발송 1회; 실제 반환 chatId=-1003930029847, ok=true.

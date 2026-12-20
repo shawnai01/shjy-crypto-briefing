@@ -1,11 +1,11 @@
-☕ 크립토 모닝 브리핑 — 2026.12.19
+☕ 크립토 모닝 브리핑 — 2026.12.20
+※ 12/18 미수록 보완 뉴스·현재가 아님
 
-1️⃣ Binance, EU 제재 대상 KuCoin 등 거래 제한
-2️⃣ SEC 직원, Bullish·Equiniti 주식 토큰화에 비조치 의견
-3️⃣ Aave, Ethereum 부실 해소에 최대 39,639 ETH 출연 제안
-4️⃣ 텍사스, 채굴·AI 대형 전력사용자 송전료 규칙 변경
-5️⃣ 프랑스 예산, 스테이블코인 교환 과세안 제외 보도 — 별도 법안은 진행 중
+1️⃣ Bitget 두바이 면허 확보 보도 — 운영 승인 별도
+2️⃣ Coinbase 호주 소매 무기한 선물 제공 보도
+3️⃣ OKX 유럽 거래량 22배 증가 주장 — 회사 발표 기준
+4️⃣ WLFI, Justin Sun 측 법률비 $36,523 지급 합의 보도 — 본안 종결 아님
+5️⃣ 일본 금리 1.5% 인상 보도·BTC $45K 회복은 18일 시점
 
-📌 규제는 거래 경로·토큰화·운영비에 직접 영향. 제안과 집행 완료는 구분해야 합니다.
-
-📄 출처·검증 한계 포함 상세: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-19.md
+📌 거래소 경쟁은 규제형·다자산으로 확대, 면허와 실제 출시 구분이 핵심.
+📄 출처·검증 한계: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-20.md
