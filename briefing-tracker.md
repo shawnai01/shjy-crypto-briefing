@@ -7,6 +7,13 @@
 
 ## 보고 이력
 
+### 2026-12-21
+- 작성 완료: reports/2026-12-21.md / latest-briefing.md
+- 전송 완료: messageId 1211; accountId=cso 지정 Telegram 직접 발송 1회. 실제 반환 chatId=-1003930029847, ok=true. 계정은 호출 인자로 확인(반환에는 계정 필드 없음).
+- 예외: 검색 422 → RSS. 기사·칼럼 5건 및 공식 본문 3건 확인. Reuters 401·국내 통계 원표·CT 직접 대조 미완료. 12/18·12/10 보완 포함.
+- GitHub 보존: briefing: 2026-12-21 커밋 대상.
+
+
 ### 2026-12-20
 - 작성 완료: reports/2026-12-20.md / latest-briefing.md
 - 전송 완료: messageId 1207; accountId=cso 지정 직접 발송 1회; 실제 반환 chatId=-1003930029847, ok=true.
