@@ -1,10 +1,11 @@
-☕ 크립토 모닝 브리핑 — 2026.12.22
+☕ 크립토 모닝 브리핑 — 2026.12.23
 
-1️⃣ 美 의회, 전쟁·사망 예측계약 금지 법안 통과 — 대통령 서명 단계
-2️⃣ TAC 브리지 운영 중단 보도 — 약 $497만 피해는 외부 추산
-3️⃣ Casa 고객 이메일·구독 정보 유출 — 키·잔액 정보는 제외됐다고 공지
-4️⃣ JPMorgan, 일본 은행에 Kinexys 확대 보도 — 참여 은행명 미공개
-5️⃣ Bitmine, ETH 공급 5% 보유 달성 발표 보도 — 미실현 손실도 확대
+1️⃣ Paribu, 핫월렛 사고 후 입출금 중단 보도 — 피해액 미확인
+2️⃣ Circle, Variational·Arc 협력에 3억 달러 약정 — Series B 1억 달러 포함
+3️⃣ VanEck, 스테이블코인 준비금용 토큰화 MMF 도입 보도
+4️⃣ Gemini Olympus, 내년 1월 JuiceX 청산·결제 개시 예정
+5️⃣ 러시아 하원, 불법 채굴 형사처벌 법안 통과 보도 — 상원·서명 남음
 
-📌 기관 채택 확대와 별개로 규제·브리지·고객정보 리스크를 구분해서 볼 때입니다.
-📄 출처·검증 한계: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-22.md
+📌 기관 인프라는 확대되지만, 자금 약정·서비스 계획과 실행 완료는 구분해야 합니다.
+
+📄 출처·상세: https://github.com/shawnai01/shjy-crypto-briefing/blob/main/reports/2026-12-23.md

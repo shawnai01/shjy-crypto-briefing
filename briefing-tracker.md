@@ -7,6 +7,12 @@
 
 ## 보고 이력
 
+### 2026-12-23
+- 작성 완료: reports/2026-12-23.md / latest-briefing.md
+- 전송 완료: messageId 1220; accountId=cso 지정 Telegram 직접 발송 1회. 실제 반환 chatId=-1003930029847, ok=true. 계정은 호출 인자로 확인(반환 계정 필드 없음).
+- 예외: 검색 422 → RSS. 기사 5건·Circle 공식 본문 확인. VanEck 리디렉션 오류·CFTC PDF 추출 실패·러시아 의회 시간 초과. Paribu 당사자·CT 전체 대조 미완료.
+- GitHub 보존: briefing: 2026-12-23 커밋 대상.
+
 ### 2026-12-22
 - 작성 완료: reports/2026-12-22.md / latest-briefing.md
 - 전송 완료: messageId 1215; accountId=cso 지정 Telegram 직접 발송 1회. 실제 반환 chatId=-1003930029847, ok=true. 계정은 호출 인자로 확인(반환 계정 필드 없음).
