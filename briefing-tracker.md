@@ -7,6 +7,13 @@
 
 ## 보고 이력
 
+### 2026-12-24
+- 작성 완료: reports/2026-12-24.md / latest-briefing.md
+- 전송 완료: messageId 1228; accountId=cso 지정 Telegram 직접 발송 1회. 실제 반환 chatId=-1003930029847, ok=true. 계정은 호출 인자로 확인(반환 계정 필드 없음).
+- 예외: 검색 422 → RSS. 기사 5건·OCC·Paribu 공식 본문 확인. Cielo X·의회 해당 게시물·프랑스 PDF·CT 전체 대조 미완료.
+- GitHub 보존: briefing: 2026-12-24 커밋 대상.
+
+
 ### 2026-12-23
 - 작성 완료: reports/2026-12-23.md / latest-briefing.md
 - 전송 완료: messageId 1220; accountId=cso 지정 Telegram 직접 발송 1회. 실제 반환 chatId=-1003930029847, ok=true. 계정은 호출 인자로 확인(반환 계정 필드 없음).
