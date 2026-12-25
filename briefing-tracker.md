@@ -7,6 +7,13 @@
 
 ## 보고 이력
 
+### 2026-12-25
+- 작성 완료: reports/2026-12-25.md / latest-briefing.md
+- 전송 완료: messageId 1232; accountId=cso 지정 Telegram 직접 발송 1회. 실제 반환 chatId=-1003930029847, ok=true. 계정은 호출 인자로 확인(반환 계정 필드 없음).
+- 예외: 검색 422 → RSS. 기사 5건·싱가포르 경찰·러시아 중앙은행 본문 확인. 한국은행 첨부 표·재무부 PDF·Butter X·CT 전체 대조 미완료.
+- GitHub 보존: briefing: 2026-12-25 커밋 대상.
+
+
 ### 2026-12-24
 - 작성 완료: reports/2026-12-24.md / latest-briefing.md
 - 전송 완료: messageId 1228; accountId=cso 지정 Telegram 직접 발송 1회. 실제 반환 chatId=-1003930029847, ok=true. 계정은 호출 인자로 확인(반환 계정 필드 없음).
