@@ -7,6 +7,13 @@
 
 ## 보고 이력
 
+### 2026-12-26
+- 작성 완료: reports/2026-12-26.md / latest-briefing.md
+- 전송 완료: messageId 1239; accountId=cso 지정 Telegram 직접 발송 1회. 실제 반환 chatId=-1003930029847, ok=true. 계정은 호출 인자로 확인(반환 계정 필드 없음).
+- 예외: 기사·해설 5건, Lido·Glassnode·CoinShares 원문 확인. Farside 403·Coinbase X 본문 미추출·CT 전체 대조 미완료. Q3 통계 해설 보완 포함.
+- GitHub 보존: briefing: 2026-12-26 커밋 대상.
+
+
 ### 2026-12-25
 - 작성 완료: reports/2026-12-25.md / latest-briefing.md
 - 전송 완료: messageId 1232; accountId=cso 지정 Telegram 직접 발송 1회. 실제 반환 chatId=-1003930029847, ok=true. 계정은 호출 인자로 확인(반환 계정 필드 없음).
